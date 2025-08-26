@@ -8,7 +8,7 @@
     "guardian": "./bin/guardian.ts"
   },
   "scripts": {
-    "dev": "ts-node bin/guardian.ts",
+    "dev": "ts-node bin/guardian.ts scan",
     "build": "tsup src/index.ts --format esm,cjs --dts",
     "test": "jest"
   },
@@ -18,7 +18,7 @@
     "cli-table2": "^0.2.0",
     "cli-table3": "^0.6.5",
     "commander": "^14.0.0",
-    "inquirer": "^12.9.3",
+    "inquirer": "^12.9.4",
     "ora": "^8.2.0",
     "pacote": "^21.0.0",
     "semver": "^7.7.2"
